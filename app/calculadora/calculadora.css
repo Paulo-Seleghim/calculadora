@@ -1,0 +1,218 @@
+.calculadora-page {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #eef4ff, #f8faff);
+}
+
+.calculadora-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e6eaf0;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(30, 64, 175, 0.12);
+}
+
+.calculadora-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.calculadora-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+}
+
+.calculadora-header h1 {
+    margin: 0;
+    color: #172033;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.calculadora-header p {
+    margin: 10px auto 0;
+    max-width: 420px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.inputs-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #dbe1ea;
+    border-radius: 12px;
+    outline: none;
+    background: #f8fafc;
+    color: #172033;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #94a3b8;
+}
+
+.input-group input:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.resultado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 130px;
+    margin: 30px 0;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #eff6ff, #eef2ff);
+    border: 1px solid #dbeafe;
+}
+
+.resultado span {
+    margin-bottom: 8px;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.resultado strong {
+    color: #1d4ed8;
+    font-size: 36px;
+    font-weight: 800;
+    word-break: break-word;
+    text-align: center;
+}
+
+.operacoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.operacoes button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.operacoes button span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.operacoes button:hover {
+    transform: translateY(-2px);
+}
+
+.operacoes button:active {
+    transform: translateY(0);
+}
+
+.btn-somar {
+    background: #2563eb;
+}
+
+.btn-somar:hover {
+    background: #1d4ed8;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+.btn-subtrair {
+    background: #475569;
+}
+
+.btn-subtrair:hover {
+    background: #334155;
+    box-shadow: 0 8px 20px rgba(71, 85, 105, 0.25);
+}
+
+.btn-multiplicar {
+    background: #7c3aed;
+}
+
+.btn-multiplicar:hover {
+    background: #6d28d9;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.25);
+}
+
+.btn-dividir {
+    background: #0891b2;
+}
+
+.btn-dividir:hover {
+    background: #0e7490;
+    box-shadow: 0 8px 20px rgba(8, 145, 178, 0.25);
+}
+
+@media (max-width: 600px) {
+    .calculadora-page {
+        padding: 30px 15px;
+    }
+
+    .calculadora-card {
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+
+    .inputs-container {
+        grid-template-columns: 1fr;
+    }
+
+    .operacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .calculadora-header h1 {
+        font-size: 27px;
+    }
+}
